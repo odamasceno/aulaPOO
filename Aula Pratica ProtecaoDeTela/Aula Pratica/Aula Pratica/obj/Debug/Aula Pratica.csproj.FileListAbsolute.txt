@@ -1,0 +1,11 @@
+C:\Users\Rafael\Desktop\POO\Aula Pratica\Aula Pratica\bin\Debug\Aula Pratica.exe.config
+C:\Users\Rafael\Desktop\POO\Aula Pratica\Aula Pratica\bin\Debug\Aula Pratica.exe
+C:\Users\Rafael\Desktop\POO\Aula Pratica\Aula Pratica\bin\Debug\Aula Pratica.pdb
+C:\Users\Rafael\Desktop\POO\Aula Pratica\Aula Pratica\obj\Debug\Aula Pratica.csproj.AssemblyReference.cache
+C:\Users\Rafael\Desktop\POO\Aula Pratica\Aula Pratica\obj\Debug\Aula_Pratica.Form1.resources
+C:\Users\Rafael\Desktop\POO\Aula Pratica\Aula Pratica\obj\Debug\Aula_Pratica.Properties.Resources.resources
+C:\Users\Rafael\Desktop\POO\Aula Pratica\Aula Pratica\obj\Debug\Aula Pratica.csproj.GenerateResource.cache
+C:\Users\Rafael\Desktop\POO\Aula Pratica\Aula Pratica\obj\Debug\Aula Pratica.csproj.CoreCompileInputs.cache
+C:\Users\Rafael\Desktop\POO\Aula Pratica\Aula Pratica\obj\Debug\Aula Pratica.exe
+C:\Users\Rafael\Desktop\POO\Aula Pratica\Aula Pratica\obj\Debug\Aula Pratica.pdb
+C:\Users\Rafael\Desktop\POO\Aula Pratica\Aula Pratica\obj\Debug\Aula Pratica.exe.config

@@ -1,0 +1,13 @@
+C:\Users\Rafael\Desktop\POO\Aula Pratica CaraOuCoroa\Aula Pratica CaraOuCoroa\bin\Debug\Aula Pratica CaraOuCoroa.exe.config
+C:\Users\Rafael\Desktop\POO\Aula Pratica CaraOuCoroa\Aula Pratica CaraOuCoroa\bin\Debug\Aula Pratica CaraOuCoroa.exe
+C:\Users\Rafael\Desktop\POO\Aula Pratica CaraOuCoroa\Aula Pratica CaraOuCoroa\bin\Debug\Aula Pratica CaraOuCoroa.pdb
+C:\Users\Rafael\Desktop\POO\Aula Pratica CaraOuCoroa\Aula Pratica CaraOuCoroa\obj\Debug\Aula Pratica CaraOuCoroa.csproj.AssemblyReference.cache
+C:\Users\Rafael\Desktop\POO\Aula Pratica CaraOuCoroa\Aula Pratica CaraOuCoroa\obj\Debug\Aula_Pratica_CaraOuCoroa.Form1.resources
+C:\Users\Rafael\Desktop\POO\Aula Pratica CaraOuCoroa\Aula Pratica CaraOuCoroa\obj\Debug\Aula_Pratica_CaraOuCoroa.Properties.Resources.resources
+C:\Users\Rafael\Desktop\POO\Aula Pratica CaraOuCoroa\Aula Pratica CaraOuCoroa\obj\Debug\Aula Pratica CaraOuCoroa.csproj.GenerateResource.cache
+C:\Users\Rafael\Desktop\POO\Aula Pratica CaraOuCoroa\Aula Pratica CaraOuCoroa\obj\Debug\Aula Pratica CaraOuCoroa.csproj.CoreCompileInputs.cache
+C:\Users\Rafael\Desktop\POO\Aula Pratica CaraOuCoroa\Aula Pratica CaraOuCoroa\obj\Debug\Aula Pratica CaraOuCoroa.exe
+C:\Users\Rafael\Desktop\POO\Aula Pratica CaraOuCoroa\Aula Pratica CaraOuCoroa\obj\Debug\Aula Pratica CaraOuCoroa.pdb
+C:\Users\Rafael\Desktop\POO\Aula Pratica CaraOuCoroa\Aula Pratica CaraOuCoroa\obj\Debug\Aula Pratica CaraOuCoroa.exe.config
+C:\Users\Rafael\Desktop\POO\Aula Pratica CaraOuCoroa\Aula Pratica CaraOuCoroa\bin\Debug\Imagens\MoedaCara.png
+C:\Users\Rafael\Desktop\POO\Aula Pratica CaraOuCoroa\Aula Pratica CaraOuCoroa\bin\Debug\Imagens\MoedaCoroa.png
