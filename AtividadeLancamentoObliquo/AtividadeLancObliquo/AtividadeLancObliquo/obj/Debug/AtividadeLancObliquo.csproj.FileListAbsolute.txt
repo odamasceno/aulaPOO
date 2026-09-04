@@ -1,0 +1,11 @@
+C:\Users\Rafael\Desktop\POO\AtividadeLancamentoObliquo\AtividadeLancObliquo\AtividadeLancObliquo\bin\Debug\AtividadeLancObliquo.exe.config
+C:\Users\Rafael\Desktop\POO\AtividadeLancamentoObliquo\AtividadeLancObliquo\AtividadeLancObliquo\bin\Debug\AtividadeLancObliquo.exe
+C:\Users\Rafael\Desktop\POO\AtividadeLancamentoObliquo\AtividadeLancObliquo\AtividadeLancObliquo\bin\Debug\AtividadeLancObliquo.pdb
+C:\Users\Rafael\Desktop\POO\AtividadeLancamentoObliquo\AtividadeLancObliquo\AtividadeLancObliquo\obj\Debug\AtividadeLancObliquo.csproj.AssemblyReference.cache
+C:\Users\Rafael\Desktop\POO\AtividadeLancamentoObliquo\AtividadeLancObliquo\AtividadeLancObliquo\obj\Debug\AtividadeLancObliquo.Form1.resources
+C:\Users\Rafael\Desktop\POO\AtividadeLancamentoObliquo\AtividadeLancObliquo\AtividadeLancObliquo\obj\Debug\AtividadeLancObliquo.Properties.Resources.resources
+C:\Users\Rafael\Desktop\POO\AtividadeLancamentoObliquo\AtividadeLancObliquo\AtividadeLancObliquo\obj\Debug\AtividadeLancObliquo.csproj.GenerateResource.cache
+C:\Users\Rafael\Desktop\POO\AtividadeLancamentoObliquo\AtividadeLancObliquo\AtividadeLancObliquo\obj\Debug\AtividadeLancObliquo.csproj.CoreCompileInputs.cache
+C:\Users\Rafael\Desktop\POO\AtividadeLancamentoObliquo\AtividadeLancObliquo\AtividadeLancObliquo\obj\Debug\AtividadeLancObliquo.exe
+C:\Users\Rafael\Desktop\POO\AtividadeLancamentoObliquo\AtividadeLancObliquo\AtividadeLancObliquo\obj\Debug\AtividadeLancObliquo.pdb
+C:\Users\Rafael\Desktop\POO\AtividadeLancamentoObliquo\AtividadeLancObliquo\AtividadeLancObliquo\obj\Debug\AtividadeLancObliquo.exe.config

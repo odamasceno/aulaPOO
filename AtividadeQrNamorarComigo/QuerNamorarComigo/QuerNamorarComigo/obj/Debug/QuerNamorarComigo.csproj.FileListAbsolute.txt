@@ -1,0 +1,11 @@
+C:\Users\Rafael\Desktop\POO\AtividadeQrNamorarComigo\QuerNamorarComigo\QuerNamorarComigo\obj\Debug\QuerNamorarComigo.csproj.AssemblyReference.cache
+C:\Users\Rafael\Desktop\POO\AtividadeQrNamorarComigo\QuerNamorarComigo\QuerNamorarComigo\obj\Debug\QuerNamorarComigo.Form1.resources
+C:\Users\Rafael\Desktop\POO\AtividadeQrNamorarComigo\QuerNamorarComigo\QuerNamorarComigo\obj\Debug\QuerNamorarComigo.Properties.Resources.resources
+C:\Users\Rafael\Desktop\POO\AtividadeQrNamorarComigo\QuerNamorarComigo\QuerNamorarComigo\obj\Debug\QuerNamorarComigo.csproj.GenerateResource.cache
+C:\Users\Rafael\Desktop\POO\AtividadeQrNamorarComigo\QuerNamorarComigo\QuerNamorarComigo\obj\Debug\QuerNamorarComigo.csproj.CoreCompileInputs.cache
+C:\Users\Rafael\Desktop\POO\AtividadeQrNamorarComigo\QuerNamorarComigo\QuerNamorarComigo\bin\Debug\QuerNamorarComigo.exe.config
+C:\Users\Rafael\Desktop\POO\AtividadeQrNamorarComigo\QuerNamorarComigo\QuerNamorarComigo\bin\Debug\QuerNamorarComigo.exe
+C:\Users\Rafael\Desktop\POO\AtividadeQrNamorarComigo\QuerNamorarComigo\QuerNamorarComigo\bin\Debug\QuerNamorarComigo.pdb
+C:\Users\Rafael\Desktop\POO\AtividadeQrNamorarComigo\QuerNamorarComigo\QuerNamorarComigo\obj\Debug\QuerNamorarComigo.exe
+C:\Users\Rafael\Desktop\POO\AtividadeQrNamorarComigo\QuerNamorarComigo\QuerNamorarComigo\obj\Debug\QuerNamorarComigo.pdb
+C:\Users\Rafael\Desktop\POO\AtividadeQrNamorarComigo\QuerNamorarComigo\QuerNamorarComigo\obj\Debug\QuerNamorarComigo.exe.config
